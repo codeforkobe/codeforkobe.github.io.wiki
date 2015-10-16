@@ -7,4 +7,6 @@
 * [イベント参加登録](https://www.codeforamerica.org/brigade/Code-for-Kobe/checkin)
 * [イベント活動グラフ](https://www.codeforamerica.org/brigade/Code-for-Kobe/attendance)
 
-## 議事録的なもの
+## 活動
+定例会が毎月第3木曜にサンパル7F会議室で開催されています。過去の記録についてはFacebookにあります。
+
