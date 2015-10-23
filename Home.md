@@ -12,6 +12,8 @@
 
 * [[09回定例]] 2015-10-15
 * [NTT docomo API勉強会&神戸市アプリコンテスト アイデアソン](https://www.facebook.com/events/743396319102136/) 2015-09-19
+ * http://www.city.kobe.lg.jp/information/opendata/contest.html
+ * https://dev.smt.docomo.ne.jp
 * [[08回定例]] 2015-09-17
 * [第1回 LOD Challenge Day KOBE 2015](http://peatix.com/event/109163) 2015-09-12
  * http://www.slideshare.net/KoujiKozaki/linked-datalod
