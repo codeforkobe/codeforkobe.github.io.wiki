@@ -31,6 +31,7 @@
 * [[01回定例]] 2015-01-15
 * 可視化勉強会 2014-12-28
  * http://www.slideshare.net/atsuhikoyasuda1/code-for-kobe
+ * http://documents.tips/data-analytics/d3js-code-for-kobe-.html
 * [[キックオフ]] 2014-12-10
 
 ## リンク集
