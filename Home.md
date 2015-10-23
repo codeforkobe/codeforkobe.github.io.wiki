@@ -30,8 +30,10 @@
 * 岡本商店街 iBeacon アイデアソン 2015-01-24
 * [[01回定例]] 2015-01-15
 * 可視化勉強会 2014-12-28
+ * https://www.facebook.com/codeforkobe/posts/1545890415657354
  * http://www.slideshare.net/atsuhikoyasuda1/code-for-kobe
- * http://documents.tips/data-analytics/d3js-code-for-kobe-.html
+ * http://www.slideshare.net/atsuhikoyasuda1/d3js-code-for-kobe
+ * http://bouzuya.hatenablog.com/entry/2014/12/28/235959
 * [[キックオフ]] 2014-12-10
 
 ## リンク集
