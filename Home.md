@@ -34,7 +34,8 @@
 * [Code For Kobe案内用記事](http://blog.yukiohyama.com/2015/03/15/feel-codeforkobe/)
 * [[02回定例]] 2015-02-19
 * [International Open Data Day in 兵庫・神戸](http://codeforkobe-3.peatix.com/) 2015-02-21
-* 関西オープンデータEXPO '15 2015-02-11
+* [関西オープンデータEXPO '15](http://expo15.theodi.jp/) 2015-02-11
+ * https://www.facebook.com/codeforkobe/posts/1566373083609087
 * [Android Project Ara とものづくりの未来](http://codeforkobe-2.peatix.com/) 2015-02-05
 * [岡本商店街 iBeacon アイデアソン](http://codeforkobe-1.peatix.com/) 2015-01-24
 * [[01回定例]] 2015-01-15
