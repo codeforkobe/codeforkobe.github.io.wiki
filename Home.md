@@ -13,13 +13,13 @@
 * [[09回定例]] 2015-10-15
 * [[08回定例]] 2015-09-17
 * [[07回定例]] 2015-08-19
- * [神戸AEDマップ リリース](http://ponpoko1968.hatenablog.com/entry/2015/07/26/182108)
+* [神戸AEDマップ リリース](http://ponpoko1968.hatenablog.com/entry/2015/07/26/182108)
 * [（台風のため定例延期）](https://www.facebook.com/events/1467406310242049/) 2015-07-16
 * [[06回定例]] 2015-06-23
 * [[05回定例]] 2015-05-21
 * [[04回定例]] 2015-04-16
 * [[03回定例]] 2015-03-19
- * [Code For Kobe案内用記事](http://blog.yukiohyama.com/2015/03/15/feel-codeforkobe/)
+* [Code For Kobe案内用記事](http://blog.yukiohyama.com/2015/03/15/feel-codeforkobe/)
 * [[02回定例]] 2015-02-19
 * [[01回定例]] 2015-01-15
 * 可視化勉強会 2014-12-28
