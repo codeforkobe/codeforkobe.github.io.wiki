@@ -22,6 +22,9 @@
 * [[03回定例]] 2015-03-19
 * [Code For Kobe案内用記事](http://blog.yukiohyama.com/2015/03/15/feel-codeforkobe/)
 * [[02回定例]] 2015-02-19
+* 関西オープンデータEXPO '15 2015-02-11
+* 「Android Project Ara とものづくりの未来」 2015-02-05
+* 岡本商店街 iBeacon アイデアソン 2015-01-24
 * [[01回定例]] 2015-01-15
 * 可視化勉強会 2014-12-28
  * http://www.slideshare.net/atsuhikoyasuda1/code-for-kobe
