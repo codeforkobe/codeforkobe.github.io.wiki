@@ -15,15 +15,9 @@
 * [[07回定例]] 2015-08-19
 * [（台風のため定例延期）](https://www.facebook.com/events/1467406310242049/) 2015-07-16
 * [[06回定例]] 2015-06-23
-* 05回定例
- * 2015-05-21
- * [Facebook event](https://www.facebook.com/events/1578682469047500/)
-* 04回定例
- * 2015-04-16
- * [Facebook event](https://www.facebook.com/events/878200718906884/)
-* 03回定例
- * 2015-03-19
- * [Facebook event](https://www.facebook.com/events/728477687272859/)
+* [[05回定例]] 2015-05-21
+* [[04回定例]] 2015-04-16
+* [[03回定例]] 2015-03-19
 * 02回定例
  * 2015-02-19
  * [Facebook イベント](https://www.facebook.com/events/779544085449177/)
