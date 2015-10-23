@@ -13,6 +13,7 @@
 * [[09回定例]] 2015-10-15
 * [NTT docomo API勉強会&神戸市アプリコンテスト アイデアソン](https://www.facebook.com/events/743396319102136/) 2015-09-19
 * [[08回定例]] 2015-09-17
+* [第1回 LOD Challenge Day KOBE 2015](http://peatix.com/event/109163) 2015-09-12
 * [[07回定例]] 2015-08-19
 * [神戸AEDマップ リリース](http://ponpoko1968.hatenablog.com/entry/2015/07/26/182108)
 * [（台風のため定例延期）](https://www.facebook.com/events/1467406310242049/) 2015-07-16
