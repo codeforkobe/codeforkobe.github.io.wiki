@@ -33,6 +33,6 @@
  * 2015-02-19
  * [Facebook イベント](https://www.facebook.com/events/779544085449177/)
  * http://webooker.info/2015/02/code-for-kobe-2015-02-19/
-* 01定例
+* 01回定例
  * 2015-01-15
  * [Facebook イベント](https://www.facebook.com/events/416937098468192/)
