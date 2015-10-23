@@ -11,4 +11,7 @@
 定例会が毎月第3木曜にサンパル7F会議室で開催されています。
 
 * [[09回定例]]
+* [08回定例(Facebook)](https://www.facebook.com/groups/1536379276600668/permalink/1660651270840134/)
+* [07回定例(Facebook)](https://www.facebook.com/groups/1536379276600668/permalink/1651324561772805/)
+* [06回定例(Facebook)](https://www.facebook.com/groups/1536379276600668/permalink/1631454183759843/)
 * 過去の記録についてはFacebookにあります
