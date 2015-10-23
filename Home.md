@@ -18,6 +18,10 @@
 * [神戸AEDマップ リリース](http://ponpoko1968.hatenablog.com/entry/2015/07/26/182108)
 * [（台風のため定例延期）](https://www.facebook.com/events/1467406310242049/) 2015-07-16
 * [IBM Bluemix勉強会](https://www.facebook.com/events/1425423084450308/) 2015-07-15
+* オープンデータ自治体サミット 2015-06-24
+ * http://www.soumu.go.jp/soutsu/kanto/press/27/0520re-2.html
+ * http://yokohamalab.jp/2015/05/20/opendatasummit/
+ * http://yokohamalab.jp/2015/07/14/ojs624_slide/
 * [[06回定例]] 2015-06-23
 * [[05回定例]] 2015-05-21
 * [[04回定例]] 2015-04-16
