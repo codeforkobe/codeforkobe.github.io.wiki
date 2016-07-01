@@ -54,5 +54,9 @@
  * http://bouzuya.hatenablog.com/entry/2014/12/28/235959
 * [[キックオフ]] 2014-12-10
 
+## データ
+* [ロゴ規定書](http://codeforkobe.github.io/logo/cfk_logo_spec.pdf)
+* [ロゴ Illustrator file](http://codeforkobe.github.io/logo/cfk_logo_fix.ai)
+
 ## リンク集
 * [神戸市オープンデータ Facebook](https://www.facebook.com/%E7%A5%9E%E6%88%B8%E5%B8%82%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF-1015998728412821/)
