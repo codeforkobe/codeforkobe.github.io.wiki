@@ -11,6 +11,8 @@
 ## 活動
 定例会が毎月第3木曜にサンパル7F会議室で開催されています。
 
+* [18回定例](https://hackpad.com/Code-for-Kobe-18th-meeting-2KclCjYWSXF) 2016-07-21
+* 17回定例 2016-06-16
 * [16回定例](https://hackpad.com/Code-for-Kobe-16th-Meeting-6Qci6I84uE3) 2016-05-19
 * [[15回定例]] 2016-04-21
 * [[14回定例]] 2016-03-17
