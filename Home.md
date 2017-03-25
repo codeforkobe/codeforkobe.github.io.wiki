@@ -1,20 +1,8 @@
-# Code for Kobe
-意見交換などは[Facebook](https://www.facebook.com/codeforkobe)で行われています。
-
-メイン以外に次のサイトがあります。
-* [Code for Kobe Connect](https://www.facebook.com/groups/1536379276600668/) : コミュニティメンバ同士の議論用で、参加したい場合はお気軽に声をかけてください。
-* [Slack](https://codeforkobe.slack.com) : チャット
-* このページ : ログなど記録系のものはこちらに置いています。16回定例から hackpad.com を使っています。
-* [イベント参加登録](https://www.codeforamerica.org/brigade/Code-for-Kobe/checkin)
-* [イベント活動グラフ](https://www.codeforamerica.org/brigade/Code-for-Kobe/attendance)
+[github pages](http://codeforkobe.github.io/) に移行しています。
 
 ## 活動
 定例会が毎月第3木曜にサンパル7F会議室で開催されています。
 
-* [22回定例](https://hackpad.com/Code-for-Kobe-22nd-meeting-gHpa0QMMtcw) 2016-11-17
-* [21回定例](https://hackpad.com/Code-for-Kobe-21st-meeting-RoDcy0hdjiX) 2016-10-20
-* [20回定例](https://hackpad.com/Code-for-Kobe-20th-meeting-qesv97aU0yZ) 2016-09-15
-* [19回定例](https://hackpad.com/Code-for-Kobe-19th-meeting-yimZESwpmX4) 2016-08-18
 * [Google for nonprofits 後プチ交流会](https://www.facebook.com/events/1558468817788579/) 2016-07-23
 * [18回定例](https://hackpad.com/Code-for-Kobe-18th-meeting-2KclCjYWSXF) 2016-07-21
 * 17回定例 2016-06-16
