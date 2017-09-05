@@ -1,0 +1,9 @@
+- [ティザーサイト](https://summit2017.code4japan.org/)
+- サミットの[Facebookイベントページ](https://www.facebook.com/events/1894711660811189/)
+  - 懇親会・ランチの申し込みは [peatix](http://cfjsummit2017.peatix.com/)
+- 9/22(金) [前夜祭のFacebookイベントページ](https://www.facebook.com/events/1450893284978863/)
+- 9/21(木) [第32回Code for Kobe定例会 in 神戸屋形船](https://www.facebook.com/events/1708784172505011/)
+- 9/16(土)～17(日) [プレイベント](https://www.facebook.com/events/113593789339246/)
+- [当日運営スタッフ](https://goo.gl/1guZJd)、
+- [ブース](https://goo.gl/beBKfn)
+- サミットの個人スポンサーを[Peatix](http://cfjsummit2017partner.peatix.com/)と[CAMPFIRE](https://camp-fire.jp/projects/view/39490)で募集中
