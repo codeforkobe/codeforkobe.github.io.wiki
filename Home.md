@@ -1,4 +1,4 @@
-[github pages](http://codeforkobe.github.io/) に移行しています。
+[hackmd](https://hackmd.io/s/S1sujZKzG) + [github pages](http://codeforkobe.github.io/) に移行しています。
 
 ## 活動
 定例会が毎月第3木曜にサンパル7F会議室で開催されています。
